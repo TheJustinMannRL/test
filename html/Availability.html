@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Availability Schedule</title>
+  <link rel="stylesheet" href="../css/Availability.css">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <h1>Study Buddy</h1>
+        <p id="header-welcome">Welcome, Tutor!</p>
+
+        <div class="header-links">
+            <a href="Booking.html" class="nav-link">Book a Session</a>
+            <a href="my-bookings.html" class="nav-link">My Bookings</a>
+            <a href="#" class="nav-link" id="logout-btn">Logout</a>
+        </div>
+    </header>
+
+    <main>
+      <div class="container">
+        
+        <div class="week-selector-group">
+            <label for="week-selector">Select a date to manage its week:</label>
+            <input type="date" id="week-selector">
+        </div>
+
+        <h3>My Weekly Availability</h3>
+        <p class="subtle-instructions">Add or remove time slots. Click 'Save All Changes' when you are done.</p>
+
+        <div class="schedule">
+          <div class="day">
+            <input type="checkbox" id="sunday">
+            <label for="sunday">Sunday</label>
+            <div class="times" id="sunday-times"></div>
+          </div>
+
+          <div class="day">
+            <input type="checkbox" id="monday">
+            <label for="monday">Monday</label>
+            <div class="times" id="monday-times"></div>
+          </div>
+
+          <div class="day">
+            <input type="checkbox" id="tuesday">
+            <label for="tuesday">Tuesday</label>
+            <div class="times" id="tuesday-times"></div>
+          </div>
+
+          <div class="day">
+            <input type="checkbox" id="wednesday">
+            <label for="wednesday">Wednesday</label>
+            <div class="times" id="wednesday-times"></div>
+          </div>
+
+          <div class="day">
+            <input type="checkbox"id="thursday">
+            <label for="thursday">Thursday</label>
+            <div class="times" id="thursday-times"></div>
+          </div>
+
+          <div class="day">
+            <input type="checkbox" id="friday">
+            <label for="friday">Friday</label>
+            <div class="times" id="friday-times"></div>
+          </div>
+
+          <div class="day">
+            <input type="checkbox" id="saturday">
+            <label for="saturday">Saturday</label>
+            <div class="times" id="saturday-times"></div>
+          </div>
+        </div>
+
+        <button id="save-schedule-btn" class="save-btn">
+          Save All Changes
+        </button>
+        
+      </div>
+    </main>
+
+  <script src="../javascript/utils.js"></script>
+  <script src="../javascript/Availability.js"></script>
+</body>
+</html>

@@ -1,0 +1,322 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --shsu-orange: #FF5100;
+    --shsu-blue: #00008B;
+    --shsu-white: #FFFFFF;
+    --shsu-gray-dark: #2C2C2C;
+    --shsu-gray-medium: #6C6C6C;
+    --shsu-gray-light: #F5F5F5;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--shsu-gray-light);
+    color: var(--shsu-gray-dark);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+
+header {
+    background: linear-gradient(135deg, var(--shsu-orange) 0%, #CC4100 100%);
+    color: var(--shsu-white);
+    text-align: center;
+    padding: 2.5rem 1rem 1.5rem 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.8rem;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+header p {
+    font-size: 1.2rem;
+    font-weight: 300;
+    opacity: 0.95;
+    margin-bottom: 1.5rem;
+}
+
+
+.header-links {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.nav-link {
+    color: var(--shsu-white);
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border: 2px solid var(--shsu-white);
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    background-color: var(--shsu-white);
+    color: var(--shsu-orange);
+    transform: translateY(-2px);
+}
+
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 1.5rem;
+}
+
+.container {
+    width: 100%;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+h3 {
+    color: var(--shsu-blue);
+    margin-bottom: 5px;
+    font-size: 1.5rem;
+}
+
+.subtle-instructions {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.schedule {
+    margin-top: 10px;
+}
+
+.day {
+    border-bottom: 1px solid #eee;
+    padding: 12px 0;
+}
+
+.day label {
+    margin-left: 6px;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.day-date-label {
+    color: #666;
+    font-size: 0.9rem;
+    font-weight: 400;
+    margin-left: 10px;
+}
+
+.times {
+    margin-top: 12px; 
+    margin-left: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.slot {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #f9f9f9;
+}
+
+.slot input[type="time"] {
+    border: none;
+    background: transparent;
+    font-family: inherit;
+    font-size: 1rem;
+}
+.slot input[type="time"]:disabled {
+    color: #333;
+    opacity: 1; 
+}
+
+
+.slot.to-delete {
+    opacity: 0.6;
+    background: #ffebee;
+}
+
+.slot.to-delete input[type="time"] {
+    text-decoration: line-through;
+}
+
+
+.del-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #e53935; 
+    font-size: 1.1rem;
+    transition: all 0.2s ease;
+}
+
+.del-btn:hover {
+    color: #c62828; 
+    transform: scale(1.2);
+}
+
+
+.add-btn {
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+    font-size: 1.2rem;
+    line-height: 28px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.add-btn:hover {
+    background: #0056b3;
+    transform: scale(1.1);
+}
+
+
+.save-btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    background: #28a745; 
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.save-btn:hover {
+    background: #218838; 
+}
+
+.save-btn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+
+
+
+
+.slot.booked {
+    background-color: #e0e0e0; 
+    border-color: #bdbdbd;
+    opacity: 0.8;
+}
+
+.slot.booked input[type="time"] {
+    font-weight: 600;
+    color: #424242;
+}
+
+.booked-label {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--shsu-blue);
+    margin-left: 8px;
+    white-space: nowrap;
+}
+
+
+
+.slot input[type="time"] {
+    border: none;
+    background: transparent;
+    font-family: inherit;
+    font-size: 1rem;
+}
+.slot input[type="time"]:disabled {
+    color: #333;
+    opacity: 1;
+}
+
+.slot .time-display {
+    font-size: 0.95rem; 
+    font-weight: 500;
+    color: #333;
+    padding: 2px 5px; 
+    white-space: nowrap; 
+}
+
+.slot.booked .time-display {
+    font-weight: 600;
+    color: #424242;
+    text-decoration: none;
+}
+
+.booked-label {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--shsu-blue);
+    margin-left: 8px;
+    white-space: nowrap;
+}
+
+.week-selector-group {
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #eee;
+}
+.week-selector-group label {
+    font-weight: 600;
+    margin-right: 10px;
+    font-size: 1.1rem;
+    color: var(--shsu-blue);
+}
+.week-selector-group input[type="date"] {
+    font-family: inherit;
+    font-size: 1rem;
+    padding: 5px;
+    border: 2px solid var(--shsu-gray-border);
+    border-radius: 4px;
+}
+
+.slot {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #f9f9f9;
+}
+
+.slot select {
+    border: none;
+    background: transparent;
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+.slot select:focus {
+    outline: none;
+}
+
+.slot .time-display {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #333;
+    padding: 2px 5px; 
+    white-space: nowrap;
+}

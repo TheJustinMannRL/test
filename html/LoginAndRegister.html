@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full-Stack & Registration Form with Admin Page</title>
+    <link rel = "stylesheet" href = "../css/LoginAndRegister.css">
+</head>
+
+<body>
+
+    <div class = "container">
+        
+        
+        <a href="homepage.html" class="back-to-home-link">← Back to Home</a>
+        
+        
+        <h1>Study Buddy</h1>
+
+        <div class = "form-box active" id = "login-form">
+            <form action = "">
+                <h2>Login</h2>
+                <div id="login-message-container"></div>
+                <input type = "text" name = "Sam ID" placeholder = "Sam ID" required>
+                <input type = "password" name = "password" placeholder = "Password" required>
+                <button type = "submit" name = "login">Login</button>
+                <p>Register for an account! <a href = "#" onclick = "showForm('register-form')">Register</a></p>
+            </form>
+        </div>
+
+        <div class = "form-box" id = "register-form">
+            <form action = "">
+                <h2>Register</h2>
+                <div id="register-message-container"></div>
+                <input type = "text" name = "FirstName" placeholder = "First Name" required>
+                <input type = "text" name = "Surname" placeholder = "Last Name" required>
+                <input type = "text" name = "Sam ID" placeholder = "Sam ID" required>
+                <input type = "password" name = "password" placeholder = "Password" required>
+                
+                <select name = "Role" id="role-select" required>
+                    <option value = "">--Select Role</option>
+                    <option value = "User" >Student</option>
+                    <option value = "Admin" >Tutor</option>
+                </select>
+
+                <div id="class-select-group" style="display: none;">
+                    <select name = "ClassNo"> 
+                        <option value="">--Select Class You Will Tutor--</option>
+                        <option value="COSC4319">COSC 4319 - Software Engineering</option>
+                        <option value="COSC3319">COSC 3319 - Data Structures</option>
+                    </select>
+                </div>
+                
+                <button type = "submit" name = "register">Register</button>
+                <p>Login into account! <a href = "#" onclick = "showForm('login-form')">Login</a></p>
+            </form>
+        </div>
+    </div>
+    
+    <script src = "../javascript/LoginAndRegister.js"></script>
+</body>
+</html>
+

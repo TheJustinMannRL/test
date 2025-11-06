@@ -1,0 +1,165 @@
+/* REMOVED: @import for Poppins font */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* REMOVED: font-family from here */
+}
+
+/*Background to the page*/
+body {
+    /* ADDED: font-family to match other pages */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(#e2e2e2, #ff5100);
+    color: #333;
+}
+/*centering*/
+.container{
+    margin: 0 15px;
+}
+/*Study Buddy on top of The form box*/
+h1 {
+    font-size: 34px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+/*properties for the Actual box*/
+.form-box {
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    display: none;
+}
+/*makes this the default form, used with javascript*/
+.form-box.active {
+    display: block;
+}
+/*Title inside the formbox*/
+h2 {
+    font-size: 34px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+/*Boxes to enter userdata*/
+input,
+Select {
+    width: 100%;
+    padding: 12px;
+    background: #eee;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 20px;
+    /* ADDED: font-family to ensure inputs match */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/*Button*/
+button {
+    width: 100%;
+    padding: 12px;
+    background: #00008B;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: #fff;
+    font-weight: 500;
+    margin-bottom: 20px;
+    transition: 0.5s;
+    /* ADDED: font-family to ensure buttons match */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/*Darkens the box*/
+button:hover {
+    background: #6884d3;
+}
+/*Centering the line under the bottom*/
+P {
+    font-size: 14.5px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+/*Giving color to the Login/Register word*/
+p a {
+    color: #7494ec;
+    text-decoration: none;
+}
+/*give a line when hovering over the login/Register*/
+p a:hover {
+    text-decoration: underline;
+}
+
+.back-to-home-link {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    text-decoration: none;
+    color: #444; /* Dark grey, but not black */
+    font-weight: 500;
+}
+.back-to-home-link:hover {
+    text-decoration: underline;
+    color: #000;
+}
+
+
+/*Study Buddy on top of The form box*/
+h1 {
+    font-size: 34px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+p a:hover {
+    text-decoration: underline;
+}
+
+/* ========================================
+ NEW MESSAGE STYLES
+========================================
+*/
+
+/* Container for the message */
+#login-message-container,
+#register-message-container {
+    width: 100%;
+    margin-bottom: 15px; /* Space between message and first input */
+    margin-top: -10px; /* Pull it closer to the h2 */
+}
+
+/* Base style for all messages */
+.message {
+    font-size: 14.5px;
+    text-align: center;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+/* Red error message */
+.error-message {
+    color: #721c24; /* Dark red text */
+    background-color: #f8d7da; /* Light red background */
+    border: 1px solid #f5c6cb;
+}
+
+/* Green success message */
+.success-message {
+    color: #155724; /* Dark green text */
+    background-color: #d4edda; /* Light green background */
+    border: 1px solid #c3e6cb;
+}

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Buddy - Choose Tutor</title>
+    <link rel="stylesheet" href="../css/Booking-confirm.css">
+    </head>
+
+<body>
+    <header>
+        <h1>Study Buddy</h1>
+        <p>Choose Your Tutor</p>
+        <div class="header-links">
+            <a href="Booking.html" class="nav-link">Book a Session</a>
+            <a href="my-bookings.html" class="nav-link">My Bookings</a>
+            <a href="Availability.html" class="nav-link" id="tutor-link" style="display: none;">My Availability</a>
+            <a href="#" class="nav-link" id="logout-btn">Logout</a>
+        </div>
+    </header>
+
+    <main>
+        
+        <div class="step-indicator">
+            <div class="step completed">
+                <div class="step-number">✓</div>
+                <div class="step-label">Select Session</div>
+            </div>
+            <div class="step-divider"></div>
+            <div class="step active">
+                <div class="step-number">2</div>
+                <div class="step-label">Choose Tutor</div>
+            </div>
+        </div>
+        
+        <div id="tutor-section">
+            
+            <div class="booking-summary">
+                <h3>Your Session Details</h3>
+                
+                <div class="summary-content">
+                    <div class="summary-item">
+                        <span class="summary-label">Course:</span>
+                        <span class="summary-value" id="summary-course">Loading...</span>
+                    </div>
+                    
+                    <div class="summary-item">
+                        <span class="summary-label">Date:</span>
+                        <span class="summary-value" id="summary-date">Loading...</span>
+                    </div>
+                    
+                    <div class="summary-item">
+                        <span class="summary-label">Time:</span>
+                        <span class="summary-value" id="summary-time">Loading...</span>
+                    </div>
+                    
+                    <div class="summary-item">
+                        <span class="summary-label">Available Tutors:</span>
+                        <span class="summary-value" id="summary-count">Loading...</span>
+                    </div>
+                </div>
+                
+                <button type="button" class="back-btn" id="back-btn">
+                    ← Change Session Details
+                </button>
+            </div>
+
+            <h2>Available Tutors</h2>
+            
+            <p class="tutor-instructions">Select a tutor to continue with your booking.</p>
+
+            <div id="tutor-list" class="tutor-list">
+                <div class="loading-message">
+                    <p>Loading available tutors...</p>
+                </div>
+            </div>
+
+            <div id="confirmation-section" style="display: none;">
+                
+                <div class="confirmation-card">
+                    <div class="confirmation-icon">✓</div>
+                    
+                    <h3>Tutor Selected!</h3>
+                    
+                    <div class="confirmation-details">
+                        <p>You have selected <strong id="selected-tutor-name"></strong> as your tutor.</p>
+                        
+                        <div class="confirmation-summary">
+                            <h4>Booking Summary</h4>
+                            <div class="summary-item">
+                                <span class="summary-label">Course:</span>
+                                <span class="summary-value" id="confirm-course"></span>
+                            </div>
+                            <div class="summary-item">
+                                <span class="summary-label">Date:</span>
+                                <span class="summary-value" id="confirm-date"></span>
+                            </div>
+                            <div class="summary-item">
+                                <span class="summary-label">Time:</span>
+                                <span class="summary-value" id="confirm-time"></span>
+                            </div>
+                            <div class="summary-item">
+                                <span class="summary-label">Tutor:</span>
+                                <span class="summary-value" id="confirm-tutor"></span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="confirmation-actions">
+                        <button type="button" class="change-btn" id="change-tutor-btn">
+                            Change Tutor
+                        </button>
+                        <button type="button" class="confirm-btn" id="confirm-booking-btn">
+                            Confirm Booking →
+                        </button>
+                    </div>
+                </div>
+                
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Study Buddy | Sam Houston State University</p>
+    </footer>
+    <script src="../javascript/utils.js"></script>
+    <script src="../javascript/booking-confirm.js"></script>
+    </body>
+</html>
